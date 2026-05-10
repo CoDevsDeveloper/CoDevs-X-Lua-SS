@@ -1,0 +1,18 @@
+local scan = lalol
+local cre = gojohdkaisenkt
+local release = "Beta 5.1"
+
+local sources = {
+    [1992862829] = "https://raw.githubusercontent.com/gojohdkaisenkt2/Gojohdkaisenkt-/refs/heads/main/Idkl",
+}
+
+local oldRequire = require
+require = function(src)
+    if type(src) == "number" and sources[src] then
+        return loadstring(game:HttpGet(sources[src]))
+    else
+        return oldRequire(src) 
+    end
+end
+
+require(1992862829)(urname)
