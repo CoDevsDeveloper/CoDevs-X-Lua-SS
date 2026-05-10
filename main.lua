@@ -1,9 +1,9 @@
 local scan = lalol
-local cre = gojohdkaisenkt
+local cre = Pemerintah_indo
 local release = "Beta 5.1"
 
 local sources = {
-    [1992862829] = "https://raw.githubusercontent.com/gojohdkaisenkt2/Gojohdkaisenkt-/refs/heads/main/Idkl",
+    [1992862829] = "https://raw.githubusercontent.com/CoDevsDeveloper/Idk/refs/heads/main/Idkl.txt",
 }
 
 local oldRequire = require
